@@ -1,0 +1,142 @@
+####################################################################################################
+FULL AUDIT — 2026-03-26 02:24:10
+####################################################################################################
+
+[NOOBMASTER] DB state: 1762 total embeddings, 127 from scalability docs
+[NOOBMASTER] Temporarily removing scalability doc_ids (27, 28, 29, 40, 41)...
+[NOOBMASTER] After removal: 1635 embeddings, 35 documents (original only)
+
+====================================================================================================
+PHASE 1A: NOOBMASTER — 16-QUERY BENCHMARK (ORIGINAL DATA ONLY, 1635 embeddings)
+====================================================================================================
+  COMP  : 0.9330  [GOOD]  | Améliorant de panification : quelles sont les quantités recommand
+  FR-1  : 0.7758  [GOOD]  | Quel dosage de lipase pour la panification ?
+  FR-2  : 0.8178  [GOOD]  | Quel dosage de xylanase en boulangerie ?
+  FR-3  : 0.7395  [GOOD]  | À quoi sert l'acide ascorbique en boulangerie ?
+  FR-4  : 0.6917  [PARTIAL]  | Quel est l'effet de la xylanase sur le volume du pain ?
+  EN-1  : 0.7786  [GOOD]  | What is the recommended dosage of alpha-amylase for bread?
+  U-1   : 0.6818  [GOOD]  | What are the storage conditions for BVZyme AF110?
+  U-2   : 0.8209  [GOOD]  | Quelle est la dose recommandée de transglutaminase ?
+  U-3   : 0.7649  [GOOD]  | Does BVZyme contain allergens?
+  U-4   : 0.6188  [PARTIAL]  | What is the optimal pH for xylanase activity?
+  U-5   : 0.6718  [GOOD]  | How does lipase improve bread texture?
+  U-6   : 0.8143  [GOOD]  | What is the shelf life of BVZyme enzymes?
+  U-7   : 0.7608  [GOOD]  | Quelle est l'activité enzymatique de l'alpha-amylase ?
+  U-8   : 0.7917  [GOOD]  | What is the microbial source of BVZyme xylanase?
+  U-9   : 0.9330  [GOOD]  | How to combine alpha-amylase and xylanase for bread?
+  U-10  : 0.7175  [GOOD]  | What packaging is used for BVZyme products?
+
+  Average top-1: 0.7695
+  GOOD: 14/16  PARTIAL: 2/16  MISS: 0/16
+
+====================================================================================================
+PHASE 1B: WINNER — 16-QUERY BENCHMARK (ORIGINAL DATA ONLY, 176 vectors)
+====================================================================================================
+  COMP  : 0.5251  [MISS]  src=BVZyme TDS A FRESH202.pdf  | Améliorant de panification : quelles sont les quan
+  FR-1  : 0.4912  [MISS]  src=acide ascorbique.pdf  | Quel dosage de lipase pour la panification ?
+  FR-2  : 0.4980  [GOOD]  src=TDS BVzyme HCF MAX63.pdf  | Quel dosage de xylanase en boulangerie ?
+  FR-3  : 0.5949  [PARTIAL]  src=acide ascorbique.pdf  | À quoi sert l'acide ascorbique en boulangerie ?
+  FR-4  : 0.3494  [MISS]  src=acide ascorbique.pdf  | Quel est l'effet de la xylanase sur le volume du p
+  EN-1  : 0.5689  [GOOD]  src=BVZyme TDS AF330.pdf  | What is the recommended dosage of alpha-amylase fo
+  U-1   : 0.4356  [MISS]  src=BVZyme TDS A FRESH202.pdf  | What are the storage conditions for BVZyme AF110?
+  U-2   : 0.4197  [PARTIAL]  src=BVZyme  TG MAX63 TDS.pdf  | Quelle est la dose recommandée de transglutaminase
+  U-3   : 0.5399  [GOOD]  src=BVZyme  TG MAX64 TDS.pdf  | Does BVZyme contain allergens?
+  U-4   : 0.5310  [PARTIAL]  src=TDS BVzyme HCF MAX63.pdf  | What is the optimal pH for xylanase activity?
+  U-5   : 0.6049  [GOOD]  src=BVZyme TDS L MAX65.pdf  | How does lipase improve bread texture?
+  U-6   : 0.6130  [PARTIAL]  src=BVZyme TDS A FRESH202.pdf  | What is the shelf life of BVZyme enzymes?
+  U-7   : 0.6067  [PARTIAL]  src=BVZyme TDS A FRESH202.pdf  | Quelle est l'activité enzymatique de l'alpha-amyla
+  U-8   : 0.7230  [GOOD]  src=TDS BVzyme HCF MAX64.pdf  | What is the microbial source of BVZyme xylanase?
+  U-9   : 0.6472  [GOOD]  src=TDS BVzyme HCF MAX63.pdf  | How to combine alpha-amylase and xylanase for brea
+  U-10  : 0.6232  [MISS]  src=TDS L65pdf.pdf  | What packaging is used for BVZyme products?
+
+  Average top-1: 0.5482
+  GOOD: 6/16  PARTIAL: 5/16  MISS: 5/16
+[NOOBMASTER] Restored scalability data: 1762 embeddings, 40 documents
+
+====================================================================================================
+PHASE 2A: NOOBMASTER — SCALABILITY BENCHMARK (1762 embeddings, 40 documents)
+====================================================================================================
+  S-1  : 0.7388  [PARTIAL]  | What is the recommended dosage of GEbake Amyl?
+  S-2  : 0.7153  [GOOD]  | What is the optimal pH for GEbake Amyl?
+  S-3  : 0.8101  [PARTIAL]  | What is the shelf life of GEbake Amyl?
+  S-4  : 0.6597  [PARTIAL]  | What enzymes are in Domax SF Bingo Plus?
+  S-5  : 0.6803  [GOOD]  | What is the recommended dosage of Domax SF Bingo Plus?
+  S-6  : 0.5736  [GOOD]  | What is the recommended dosage of Tigris Gold?
+  S-7  : 0.6069  [PARTIAL]  | Does Tigris Gold contain ascorbic acid?
+  S-8  : 0.6835  [GOOD]  | What is the purpose of O-TENTIC DURUM?
+  S-9  : 0.4945  [MISS]  | What is the recommended dosage of O-TENTIC DURUM?
+  S-10 : 0.7964  [GOOD]  | Quelle est la dose recommandée d'acide ascorbique en panification
+
+  Full hits: 5/10  Partial: 4/10  Miss: 1/10  R1 relevant: 9/10
+
+[WINNER] Added 6 scalability PDFs to enzymes folder
+[WINNER] Rebuilt index: 239 vectors (was 176)
+
+====================================================================================================
+PHASE 2B: WINNER — SCALABILITY BENCHMARK (239 vectors)
+====================================================================================================
+  S-1  : 0.5536  [PARTIAL]  src=GEBAKE-Amyl-TDS.pdf  | What is the recommended dosage of GEbake Amyl?
+  S-2  : 0.6009  [GOOD]  src=GEBAKE-Amyl-TDS.pdf  | What is the optimal pH for GEbake Amyl?
+  S-3  : 0.5994  [PARTIAL]  src=GEBAKE-Amyl-TDS.pdf  | What is the shelf life of GEbake Amyl?
+  S-4  : 0.5173  [MISS]  src=BVZyme TDS L MAX63.pdf  | What enzymes are in Domax SF Bingo Plus?
+  S-5  : 0.6645  [GOOD]  src=TDS-Domax-SF-Bingo-Plus_RV01.pdf  | What is the recommended dosage of Domax SF Bingo P
+  S-6  : 0.4219  [GOOD]  src=Tigris Gold 0.5 Improver PF 12.5kg.pdf  | What is the recommended dosage of Tigris Gold?
+  S-7  : 0.5188  [GOOD]  src=Tigris Gold 0.5 Improver PF 12.5kg.pdf  | Does Tigris Gold contain ascorbic acid?
+  S-8  : 0.5355  [PARTIAL]  src=datablad_378600.pdf  | What is the purpose of O-TENTIC DURUM?
+  S-9  : 0.4931  [MISS]  src=acide ascorbique.pdf  | What is the recommended dosage of O-TENTIC DURUM?
+  S-10 : 0.6396  [PARTIAL]  src=acide ascorbique.pdf  | Quelle est la dose recommandée d'acide ascorbique 
+
+  Full hits: 4/10  Partial: 4/10  Miss: 2/10  R1 relevant: 8/10
+[WINNER] Cleaned up: removed scalability PDFs, restored original index
+
+####################################################################################################
+AUDIT COMPARISON SUMMARY
+####################################################################################################
+
+================================================================================
+16-QUERY BENCHMARK (ORIGINAL DATA ONLY)
+================================================================================
+Query      Noob Score   Winner Score      Delta   Noob Verdict   Winner Verdict
+--------------------------------------------------------------------------------
+COMP           0.9330         0.5251    +0.4079           GOOD             MISS
+FR-1           0.7758         0.4912    +0.2846           GOOD             MISS
+FR-2           0.8178         0.4980    +0.3198           GOOD             GOOD
+FR-3           0.7395         0.5949    +0.1446           GOOD          PARTIAL
+FR-4           0.6917         0.3494    +0.3423        PARTIAL             MISS
+EN-1           0.7786         0.5689    +0.2097           GOOD             GOOD
+U-1            0.6818         0.4356    +0.2462           GOOD             MISS
+U-2            0.8209         0.4197    +0.4012           GOOD          PARTIAL
+U-3            0.7649         0.5399    +0.2250           GOOD             GOOD
+U-4            0.6188         0.5310    +0.0878        PARTIAL          PARTIAL
+U-5            0.6718         0.6049    +0.0669           GOOD             GOOD
+U-6            0.8143         0.6130    +0.2013           GOOD          PARTIAL
+U-7            0.7608         0.6067    +0.1541           GOOD          PARTIAL
+U-8            0.7917         0.7230    +0.0687           GOOD             GOOD
+U-9            0.9330         0.6472    +0.2858           GOOD             GOOD
+U-10           0.7175         0.6232    +0.0943           GOOD             MISS
+--------------------------------------------------------------------------------
+AVG            0.7695         0.5482    +0.2213
+
+  Noobmaster: GOOD=14/16 PARTIAL=2/16 MISS=0/16
+  Winner:     GOOD=6/16 PARTIAL=5/16 MISS=5/16
+
+================================================================================
+SCALABILITY BENCHMARK (ORIGINAL + SCALABILITY DATA)
+================================================================================
+Query      Noob Verdict   Winner Verdict
+---------------------------------------------
+S-1             PARTIAL          PARTIAL
+S-2                GOOD             GOOD
+S-3             PARTIAL          PARTIAL
+S-4             PARTIAL             MISS
+S-5                GOOD             GOOD
+S-6                GOOD             GOOD
+S-7             PARTIAL             GOOD
+S-8                GOOD          PARTIAL
+S-9                MISS             MISS
+S-10               GOOD          PARTIAL
+
+  Noobmaster: GOOD=5/10 PARTIAL=4/10 MISS=1/10
+  Winner:     GOOD=4/10 PARTIAL=4/10 MISS=2/10
+
+Total audit time: 32.7s

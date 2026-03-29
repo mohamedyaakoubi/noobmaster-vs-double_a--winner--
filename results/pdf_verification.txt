@@ -1,0 +1,391 @@
+================================================================================
+1. AF110 STORAGE (Query U-1)
+================================================================================
+AF110 Storage section:
+Storage
+
+TG MAX63 Storage section:
+Storage
+
+Are they identical? True
+
+================================================================================
+2. ALPHA-AMYLASE ACTIVITY VALUES (Query U-7)
+================================================================================
+BVZyme TDS AF330.pdf Activity: Activity
+11900 FAU/g
+BVZyme TDS AF220.pdf Activity: Activity
+11000 FAU/g
+BVZyme TDS AF110.pdf Activity: Activity
+150000 SKB/g
+
+================================================================================
+3. ALLERGEN INFORMATION (Query U-3)
+================================================================================
+BVZyme  GOX 110 TDS(1).pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme  TG MAX63 TDS.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme  TG MAX64 TDS.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme  TG881 TDS(1).pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme  TG883 TDS.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme GO MAX 63 TDS.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme GO MAX 65.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS A FRESH101.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS A FRESH202.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS A FRESH303.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS A SOFT205.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS A SOFT305(1).pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS A SOFT405.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS AF110.pdf: Allergens In compliance with the list of major allergens in Annex II of Regulation
+1169/2011, this product contains the following allergen: gluten.
+BVZyme TDS AF220.pdf: Allergens In compliance with the list of major allergens in Annex II of Regulation
+1169/2011, this product contains the following allergen: gluten.
+BVZyme TDS AF330.pdf: Allergens In compliance with the list of major allergens in Annex II of Regulation
+1169/2011, this product contains the following allergen: gluten.
+BVZyme TDS AMG1400.pdf: Allergens In compliance with the list of major allergens in Annex II of Regulation
+1169/2011, this product contains the following allergen: gluten.
+BVZyme TDS AMG880.pdf: Allergens In compliance with the list of major allergens in Annex II of Regulation
+1169/2011, this product contains the following allergen: gluten.
+BVZyme TDS L MAX X.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS L MAX63.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS L MAX64.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS L MAX65.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZyme TDS L55pdf.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+BVZymeTDSAF SX.pdf: Allergens In compliance with the list of majorallergens in AnnexII of Regulation
+1169/2011, thisproduct containsthe following allergen:gluten.
+TDS BVZyme HCB708.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVZyme HCB709.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVZyme HCB710.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVzyme HCF MAX X.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVzyme HCF MAX63.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVzyme HCF MAX64.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVzyme HCF400.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVzyme HCF500.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS BVzyme HCF600.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+TDS L65pdf.pdf: Allergens In compliance with the list of major allergens in Annex II, Regulation
+1169/2011, this product contains the following allergens: gluten
+
+================================================================================
+4. SHELF LIFE / DURABILITY (Query U-6)
+================================================================================
+BVZyme  GOX 110 TDS(1).pdf: Date of minimum durability: 24 months.
+BVZyme  TG MAX63 TDS.pdf: Date of minimum durability: 24 months.
+BVZyme  TG MAX64 TDS.pdf: Date of minimum durability: 24 months.
+BVZyme  TG881 TDS(1).pdf: Date of minimum durability: 24 months.
+BVZyme  TG883 TDS.pdf: Date of minimum durability: 24 months.
+BVZyme GO MAX 63 TDS.pdf: Date of minimum durability: 24 months.
+BVZyme GO MAX 65.pdf: Date of minimum durability: 24 months.
+BVZyme TDS A FRESH101.pdf: shelf life.
+BVZyme TDS A FRESH202.pdf: shelf life.
+BVZyme TDS A FRESH303.pdf: shelf life.
+BVZyme TDS A SOFT205.pdf: shelf life.
+BVZyme TDS A SOFT305(1).pdf: shelf life.
+BVZyme TDS A SOFT405.pdf: shelf
+life.
+BVZyme TDS AF110.pdf: Date of minimum durability: 24 months.
+BVZyme TDS AF220.pdf: Date of minimum durability: 24 months.
+BVZyme TDS AF330.pdf: Date of minimum durability: 24 months.
+BVZyme TDS AMG1400.pdf: Date of minimum durability: 24 months.
+BVZyme TDS AMG880.pdf: Date of minimum durability: 24 months.
+BVZyme TDS L MAX X.pdf: Date of minimum durability: 24 months.
+BVZyme TDS L MAX63.pdf: Date of minimum durability: 24 months.
+BVZyme TDS L MAX64.pdf: Date of minimum durability: 24 months.
+BVZyme TDS L MAX65.pdf: Date of minimum durability: 24 months.
+BVZyme TDS L55pdf.pdf: Date of minimum durability: 24 months.
+BVZymeTDSAF SX.pdf: durability:24months.
+TDS BVZyme HCB708.pdf: Date of Minimum Durability: 24 months
+TDS BVZyme HCB709.pdf: Date of Minimum Durability: 24 months
+TDS BVZyme HCB710.pdf: Date of Minimum Durability: 24 months
+TDS BVzyme HCF MAX X.pdf: Date of Minimum Durability: 24 months
+TDS BVzyme HCF MAX63.pdf: Date of Minimum Durability: 24 months
+TDS BVzyme HCF MAX64.pdf: Date of Minimum Durability: 24 months
+TDS BVzyme HCF400.pdf: Date of Minimum Durability: 24 months
+TDS BVzyme HCF500.pdf: Date of Minimum Durability: 24 months
+TDS BVzyme HCF600.pdf: Date of Minimum Durability: 24 months
+TDS L65pdf.pdf: Date of minimum durability: 24 months.
+
+Unique shelf life texts found: 5
+
+================================================================================
+5. PACKAGING INFORMATION (Query U-10)
+================================================================================
+BVZyme  GOX 110 TDS(1).pdf: Package:
+Carton box of 25 kg
+BVZyme  TG MAX63 TDS.pdf: Package:
+Carton box of 25 kg
+BVZyme  TG MAX64 TDS.pdf: Package:
+Carton box of 25 kg
+BVZyme  TG881 TDS(1).pdf: Package:
+Carton box of 25 kg
+BVZyme  TG883 TDS.pdf: Package:
+Carton box of 25 kg
+BVZyme GO MAX 63 TDS.pdf: Package:
+Carton box of 25 kg
+BVZyme GO MAX 65.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS A FRESH101.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS A FRESH202.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS A FRESH303.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS A SOFT205.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS A SOFT305(1).pdf: Package:
+Carton box of 25 kg
+BVZyme TDS A SOFT405.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS AF110.pdf: Packaging
+Carton box of 25 kg
+BVZyme TDS AF220.pdf: Packaging
+Carton box of 25 kg
+BVZyme TDS AF330.pdf: Packaging
+Carton box of 25 kg .
+BVZyme TDS AMG1400.pdf: Packaging
+Carton box of 25 kg .
+BVZyme TDS AMG880.pdf: Packaging
+Carton box of 25 kg .
+BVZyme TDS L MAX X.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS L MAX63.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS L MAX64.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS L MAX65.pdf: Package:
+Carton box of 25 kg
+BVZyme TDS L55pdf.pdf: Package:
+Carton box of 25 kg
+BVZymeTDSAF SX.pdf: Packaging
+Cartonboxof25kg
+TDS BVZyme HCB708.pdf: Package:
+Carton box of 25 kg
+TDS BVZyme HCB709.pdf: Package:
+Carton box of 25 kg
+TDS BVZyme HCB710.pdf: Package:
+Carton box of 25 kg
+TDS BVzyme HCF MAX X.pdf: Package:
+Carton box of 25 kg
+TDS BVzyme HCF MAX63.pdf: Package:
+Carton box of 25 kg
+TDS BVzyme HCF MAX64.pdf: Package:
+Carton box of 25 kg
+TDS BVzyme HCF400.pdf: Package:
+Carton box of 25 kg
+TDS BVzyme HCF500.pdf: Package:
+Carton box of 25 kg
+TDS BVzyme HCF600.pdf: Package:
+Carton box of 25 kg
+TDS L65pdf.pdf: Package:
+Carton box of 25 kg
+
+Unique packaging texts: 4
+
+================================================================================
+6. MICROBIAL SOURCE - XYLANASE (Query U-8)
+================================================================================
+TDS BVZyme HCB708.pdf: Effective material
+Bacterial xylanase produced by fermenting a selected strain of Bacillus subtilis, with the application of modern
+TDS BVZyme HCB709.pdf: Effective material
+Bacterial xylanase produced by fermenting a selected unique strain of Bacillus subtilis, with the application of modern
+TDS BVZyme HCB710.pdf: Effective material
+Bacterial xylanase produced by fermenting a selected unique strain of Bacillus subtilis, with the application of modern
+TDS BVzyme HCF MAX X.pdf: Effective material
+Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern
+TDS BVzyme HCF MAX63.pdf: Effective material
+Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern
+TDS BVzyme HCF MAX64.pdf: Effective material
+Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern
+TDS BVzyme HCF400.pdf: Effective material
+Fungal xylanase produced by fermenting a selected strain of Aspergillus niger, with the application of modern
+TDS BVzyme HCF500.pdf: Effective material
+Fungal xylanase produced by fermenting a selected unique strain of Aspergillus niger, with the application of modern
+TDS BVzyme HCF600.pdf: Effective material
+Fungal xylanase produced by fermenting a selected unique strain of Aspergillus niger, with the application of modern
+
+================================================================================
+7. LIPASE FUNCTION / TEXTURE (Query U-5)
+================================================================================
+BVZyme TDS L MAX X.pdf: Function
+Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+BVZyme TDS L MAX63.pdf: Function
+Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+BVZyme TDS L MAX64.pdf: Function
+Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+BVZyme TDS L MAX65.pdf: Function
+Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+BVZyme TDS L55pdf.pdf: Function
+Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+TDS L65pdf.pdf: Function
+Increase softness improve dough handling,fine regular crumb structure,improve stability and tolerance,volumn.
+
+================================================================================
+8. XYLANASE AND VOLUME (Query FR-4)
+================================================================================
+TDS BVZyme HCB708.pdf Function: application of modern
+biotechnology.
+Activity
+568 XylH/g
+Application
+BVZyme HCB708® used in bakery and bread applications.
+Function
+optimize gluten extensibility and gas retention, improve oven spring
+  Volume mentions: ['tensibility and gas retention, improve oven spring and loaf volume, increase overall volume, enhance']
+TDS BVZyme HCB709.pdf Function: application of modern
+biotechnology.
+Activity
+577 XylH/g
+Application
+BVZyme HCB709® used in bakery and bread applications.
+Function
+Increase elasticity, boost proofing stability, optimize gluten exten
+  Volume mentions: ['volume, increase overall volume, enhance tolerance, improve baking performance of flour, an']
+TDS BVZyme HCB710.pdf Function: application of modern
+biotechnology.
+Activity
+583 XylH/g
+Application
+BVZyme HCB710® used in bakery and bread applications.
+Function
+Improve loaf volume, enhance stability, increase elasticity, boost p
+  Volume mentions: ['Improve loaf volume, enhance stability, increase elasticity, boost proofing sta', 'retention, improve oven spring and loaf volume, increase overall volume, enhance tolerance, improve baking']
+TDS BVzyme HCF MAX X.pdf Function: application of modern
+biotechnology.
+Activity
+23500 XylH/g
+Application
+BVZyme HCF MAX Xused in bakery and bread application s.
+Function
+Optimize Gluten extensibility and gas retention, improve oven sp
+  Volume mentions: ['tensibility and gas retention, improve oven spring and loaf volume, increase volume, increase']
+TDS BVzyme HCF MAX63.pdf Function: application of modern
+biotechnology.
+Activity
+2205 XylH/g
+Application
+BVZyme HCF MAX6 3®used in bakery and breadapplicatio ns.
+Function
+Optimize Gluten extensibility and gas retention, improve oven sp
+  Volume mentions: ['tensibility and gas retention, improve oven spring and loaf volume, increase volume, increase']
+TDS BVzyme HCF MAX64.pdf Function: application of modern
+biotechnology.
+Activity
+7850XylH/g
+Application
+BVZyme HCF MAX 64®used in bakery and bread applicatio ns.
+Function
+Optimize Gluten extensibility and gas retention, improve oven sp
+  Volume mentions: ['tensibility and gas retention, improve oven spring and loaf volume, increase volume, increase']
+TDS BVzyme HCF400.pdf Function: application of modern
+biotechnology.
+Activity
+2040 XylH/g
+Application
+BVZyme HCF400® used in bakery and bread applications.
+Function
+Increase volume, increase tolerance, improve baking performance of 
+  Volume mentions: ['Increase volume, increase tolerance, improve baking performance of flour an']
+TDS BVzyme HCF500.pdf Function: application of modern
+biotechnology.
+Activity
+2110 XylH/g
+Application
+BVZyme HCF500® used in bakery and bread applications.
+Function
+Optimize Gluten extensibility and gas retention, improve oven sprin
+  Volume mentions: ['tensibility and gas retention, improve oven spring and loaf volume, increase volume, increase']
+TDS BVzyme HCF600.pdf Function: application of modern
+biotechnology.
+Activity
+7750 XylH/g
+Application
+BVZyme HCF600® used in bakery and bread applications.
+Function
+Optimize Gluten extensibility and gas retention, improve oven sprin
+  Volume mentions: ['tensibility and gas retention, improve oven spring and loaf volume, increase volume, increase']
+
+================================================================================
+9. OPTIMAL pH FOR XYLANASE (Query U-4)
+================================================================================
+TDS BVZyme HCB708.pdf: Physicochemical
+TDS BVZyme HCB708.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVZyme HCB709.pdf: Physicochemical
+TDS BVZyme HCB709.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVZyme HCB710.pdf: Physicochemical
+TDS BVZyme HCB710.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVzyme HCF MAX X.pdf: Physicochemical
+TDS BVzyme HCF MAX X.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVzyme HCF MAX63.pdf: Physicochemical
+TDS BVzyme HCF MAX63.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVzyme HCF MAX64.pdf: Physicochemical
+TDS BVzyme HCF MAX64.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVzyme HCF400.pdf: Physicochemical
+TDS BVzyme HCF400.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVzyme HCF500.pdf: Physicochemical
+TDS BVzyme HCF500.pdf: Staphylococcus aureus: absent in 1 g
+TDS BVzyme HCF600.pdf: Physicochemical
+TDS BVzyme HCF600.pdf: Staphylococcus aureus: absent in 1 g
+
+================================================================================
+10. ASCORBIC ACID PURPOSE (Query FR-3)
+================================================================================
+Purpose section: Résumé Général
+L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme
+améliorant de panification pour renforcer la qualité des pains, biscuits et produits de
+boulangerie.
+Propriétés Principales
+ Action oxydante : Renforce le gluten par création de ponts disulfurés
+ Amélioration du volume : Augmente la capacité de rétention de gaz carbonique
+ Raccourcissement de la fermentation : Idéal pour procédés rapides et contrôlés
+ Amélioration de la structure : Texture
+
+================================================================================
+11. DOSAGE RANGES - SOURCE VERIFICATION
+================================================================================
+[COMP/EN-1] BVZyme TDS AF330.pdf (alpha-amylase): Dosage
+2-10 ppm
+
+[COMP/FR-2] TDS BVZyme HCB708.pdf (xylanase): Dosage
+5-30 ppm
+
+[COMP] acide ascorbique.pdf (ascorbic acid): Dosages Recommandés (ppm*)
+*ppm = parties par million = g/tonne de farine
+Type de Production Dosage (ppm) Observations
+Panification directe standard 20-60 Production classique
+Panification avec pousse 60-80 Meilleure régularité
+lente
+Blocage froid positif (2°C) 80-100 Renforce le réseau
+glutenique
+S
+
+[FR-1] TDS L65pdf.pdf (lipase): Dosage
+5-50 ppm
+
+[U-2] BVZyme  TG MAX64 TDS.pdf (transglutaminase): Dosage
+5-20 ppm
+

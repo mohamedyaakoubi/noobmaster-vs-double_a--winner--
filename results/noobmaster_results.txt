@@ -1,0 +1,174 @@
+
+================================================================================
+[COMP] Ameliorant de panification : quelles sont les quantites recommandees d'alpha-amylase, de xylanase et d'acide ascorbique ?
+================================================================================
+  R1: score=0.9330
+      TEXT: Dosage alpha-amylase (BVZyme AF330) boulangerie panification : 2-10.
+  R2: score=0.9185
+      TEXT: Dosage xylanase (BVzyme HCF400) boulangerie panification : 15-35.
+  R3: score=0.8635
+      TEXT: Dosage acide ascorbique (vitamine C, E300) boulangerie panification : 50-75 ppm.
+
+
+================================================================================
+[FR-1] Quel dosage de lipase pour la panification ?
+================================================================================
+  R1: score=0.7758
+      TEXT: Dosage lipase (L65pdf) boulangerie panification : 5-50.
+  R2: score=0.7627
+      TEXT: Dosage lipase (BVZyme L55pdf) boulangerie panification : 5-50.
+  R3: score=0.7597
+      TEXT: Dosage lipase (BVZyme L MAX64) boulangerie panification : 5-60.
+
+
+================================================================================
+[FR-2] Quel dosage de xylanase en boulangerie ?
+================================================================================
+  R1: score=0.8178
+      TEXT: BVzyme HCF500 (xylanase) dosage for bakery: General dosage: 15-35 ppm. Wheat flour standardization: 5-20 ppm. Bread improvement: 10-70 ppm.
+  R2: score=0.8153
+      TEXT: BVZyme HCB709 (xylanase) dosage for bakery: General dosage: 5-20 ppm.
+  R3: score=0.8146
+      TEXT: BVZyme HCB708 (xylanase) dosage for bakery: General dosage: 5-30 ppm.
+
+
+================================================================================
+[FR-3] A quoi sert l'acide ascorbique en boulangerie ?
+================================================================================
+  R1: score=0.7395
+      TEXT: À quoi sert l'acide ascorbique en boulangerie ? L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme améliorant de panification pour renforcer la qualité des pains, biscuits et produits de boulangerie. Propriétés Principales  Action oxydante : Renforce le gluten par création de ponts disulfurés  Amélioration du volume : Augmente la capacité de rétention de
+  R2: score=0.6224
+      TEXT: Recommended dosage of ascorbic acid (vitamin C, E300) for bakery: 50-75 ppm on flour.
+  R3: score=0.6087
+      TEXT: Acide ascorbique (vitamine C, E300) : Résumé Général L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme améliorant de panification pour renforcer la qualité des pains, biscuits et produits de boulangerie.
+
+
+================================================================================
+[FR-4] Quel est l'effet de la xylanase sur le volume du pain ?
+================================================================================
+  R1: score=0.6917
+      TEXT: BVzyme HCF MAX X (xylanase): Bread Improvement 1-15ppm
+  R2: score=0.6880
+      TEXT: BVZyme HCB710 (xylanase): Function Improve loaf volume, enhance stability, increase elasticity, boost proofing stability, optimize gluten extensibility and gas retention, improve oven spring and loaf volume, increase overall volume, enhance tolerance, improve baking performance of flour, and improve stability.
+  R3: score=0.4209
+      TEXT: BVzyme HCF MAX X (xylanase): Dosage 0.5-2ppm
+
+
+================================================================================
+[EN-1] What is the recommended dosage of alpha-amylase for bread?
+================================================================================
+  R1: score=0.7786
+      TEXT: BVZyme AF220 (alpha-amylase) dosage for bakery: General dosage: 2-10 ppm.
+  R2: score=0.7775
+      TEXT: BVZyme AF330 (alpha-amylase) dosage for bakery: General dosage: 2-10 ppm.
+  R3: score=0.7755
+      TEXT: BVZyme AF110 (alpha-amylase) dosage for bakery: General dosage: 2-12 ppm.
+
+
+================================================================================
+[U-1] What are the storage conditions for BVZyme AF110?
+================================================================================
+  R1: score=0.6818
+      TEXT: BVZyme AF110 (alpha-amylase) storage conditions and shelf life: minimum durability: 24 months. Store in a cool, dry place (below 20°C)..
+  R2: score=0.6510
+      TEXT: BVZyme AF330 (alpha-amylase) storage conditions and shelf life: minimum durability: 24 months. Store in a cool, dry place (below 20°C)..
+
+
+================================================================================
+[U-2] Quelle est la dose recommandee de transglutaminase ?
+================================================================================
+  R1: score=0.8209
+      TEXT: BVZyme TG MAX63 (transglutaminase): Dosage 5-25 ppm
+  R2: score=0.8106
+      TEXT: BVZyme TG883 (transglutaminase): Dosage 5-30 ppm
+  R3: score=0.8098
+      TEXT: BVZyme TG MAX64 (transglutaminase): Dosage 5-20 ppm
+
+
+================================================================================
+[U-3] Does BVZyme contain allergens?
+================================================================================
+  R1: score=0.7649
+      TEXT: BVZyme GO MAX 63 (glucose oxidase): Allergens In compliance with the list of major
+  R2: score=0.7598
+      TEXT: BVZyme GO MAX 65 (glucose oxidase): Allergens In compliance with the list of major
+  R3: score=0.7569
+      TEXT: BVZyme HCB710 (xylanase): Allergens In compliance with the list of major
+
+
+================================================================================
+[U-4] What is the optimal pH for xylanase activity?
+================================================================================
+  R1: score=0.6188
+      TEXT: BVzyme HCF MAX X (xylanase): Product Description Enzyme preparation based on xylanase.
+  R2: score=0.6185
+      TEXT: BVzyme HCF MAX X (xylanase): Activity 23500 XylH/g
+  R3: score=0.6116
+      TEXT: BVzyme HCF MAX X (xylanase): application s.
+
+
+================================================================================
+[U-5] How does lipase improve bread texture?
+================================================================================
+  R1: score=0.6718
+      TEXT: BVZyme L MAX63 (lipase): Function Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+  R2: score=0.6709
+      TEXT: BVZyme L MAX64 (lipase): Function Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+  R3: score=0.6543
+      TEXT: BVZyme L55pdf (lipase): Function Increase volume,fine regular crumb structure,improve stability and tolerance,improve dough handling.
+
+
+================================================================================
+[U-6] What is the shelf life of BVZyme enzymes?
+================================================================================
+  R1: score=0.8143
+      TEXT: BVZyme GO MAX 65 (glucose oxidase): Date of minimum durability: 24 months. Store in a cool, dry place (below 20°C).
+  R2: score=0.8140
+      TEXT: BVZyme GO MAX 63 (glucose oxidase): Date of minimum durability: 24 months. Store in a cool, dry place (below 20°C).
+  R3: score=0.8035
+      TEXT: BVZyme GO MAX 65 (glucose oxidase) storage conditions and shelf life: minimum durability: 24 months. Store in a cool, dry place (below 20°C)..
+
+
+================================================================================
+[U-7] Quelle est l'activite enzymatique de l'alpha-amylase ?
+================================================================================
+  R1: score=0.7608
+      TEXT: BVZyme AF330 (alpha-amylase): Activity 11900 FAU/g
+  R2: score=0.7595
+      TEXT: BVZyme AF220 (alpha-amylase): Activity 11000 FAU/g
+  R3: score=0.7363
+      TEXT: BVZyme AF110 (alpha-amylase): Activity 150000 SKB/g
+
+
+================================================================================
+[U-8] What is the microbial source of BVZyme xylanase?
+================================================================================
+  R1: score=0.7917
+      TEXT: BVZyme HCB710 (xylanase): Product: Enzyme preparation based on endo-xylanase.. Source: Bacterial xylanase produced by fermenting a selected unique strain of Bacillus subtilis, with the. Activity: 583 XylH/g.
+  R2: score=0.7888
+      TEXT: BVZyme HCB708 (xylanase): Product: Enzyme preparation based on xylanase.. Source: Bacterial xylanase produced by fermenting a selected strain of Bacillus subtilis, with the. Activity: 568 XylH/g.
+  R3: score=0.7862
+      TEXT: BVZyme HCB709 (xylanase): Product: Enzyme preparation based on endo-xylanase.. Source: Bacterial xylanase produced by fermenting a selected unique strain of Bacillus subtilis, with the. Activity: 577 XylH/g.
+
+
+================================================================================
+[U-9] How to combine alpha-amylase and xylanase for bread?
+================================================================================
+  R1: score=0.9330
+      TEXT: Dosage alpha-amylase (BVZyme AF330) boulangerie panification : 2-10.
+  R2: score=0.9299
+      TEXT: Dosage alpha-amylase (BVZyme AF220) boulangerie panification : 2-10.
+  R3: score=0.9185
+      TEXT: Dosage xylanase (BVzyme HCF400) boulangerie panification : 15-35.
+
+
+================================================================================
+[U-10] What packaging is used for BVZyme products?
+================================================================================
+  R1: score=0.7175
+      TEXT: BVZyme GOX 110 (glucose oxidase) packaging: Carton box of 25 kg.
+  R2: score=0.7108
+      TEXT: BVZyme GO MAX 63 (glucose oxidase) packaging: Carton box of 25 kg.
+  R3: score=0.7106
+      TEXT: BVZyme A SOFT305 (maltogenic amylase) packaging: Carton box of 25 kg.
+

@@ -1,0 +1,452 @@
+====================================================================================================
+SCALABILITY ANSWER-HELPFULNESS: WINNING SOLUTION (AyaZantour/RagProject)
+Methodology: For each query, verify R1-R3 come from the CORRECT product
+             and the fragment ACTUALLY CONTAINS the answer data.
+             Specific values cross-checked against source PDFs via pdfplumber.
+====================================================================================================
+
+================================================================================
+[S-1] What is the recommended dosage of GEbake Amyl?
+  Expected: 20-100 ppm
+  Correct source: GEBAKE-Amyl-TDS.pdf
+================================================================================
+  R1: score=0.5536  source=GEBAKE-Amyl-TDS.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Technical Data Sheet  
+Product Name:  GEbake Amyl  
+Category:  Food Enzyme – Alpha Amylase  
+ 
+Description of Product  
+GEbake Amyl is a specially formulated Alpha Amylase enzyme designed for bread and yeast -
+raised bakery applications. It enhances 
+
+  R2: score=0.4806  source=acide ascorbique.pdf
+       WRONG PRODUCT (false positive!)
+       TEXT: on en endroit sec 
+ 
+Dosages Recommandés (ppm*)  
+*ppm = parties par million = g/tonne de farine 
+Type de Production Dosage (ppm) Observations 
+Panification directe standard 20-60 Production classique 
+Panification avec pousse 
+lente 60-80 Meilleure 
+
+  R3: score=0.4571  source=acide ascorbique.pdf
+       WRONG PRODUCT (false positive!)
+       TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 k
+
+  >>> VERDICT: PARTIAL — R1 is from correct product but chunk lacks the actual answer
+
+================================================================================
+[S-2] What is the optimal pH range for GEbake Amyl?
+  Expected: pH 5.5-6.5
+  Correct source: GEBAKE-Amyl-TDS.pdf
+================================================================================
+  R1: score=0.5967  source=GEBAKE-Amyl-TDS.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Technical Data Sheet  
+Product Name:  GEbake Amyl  
+Category:  Food Enzyme – Alpha Amylase  
+ 
+Description of Product  
+GEbake Amyl is a specially formulated Alpha Amylase enzyme designed for bread and yeast -
+raised bakery applications. It enhances 
+
+  R2: score=0.4785  source=BVZyme TDS A FRESH202.pdf
+       WRONG PRODUCT, no answer
+       TEXT: Product Description
+Enzyme preparation based on Maltogenic Amylase  
+ 
+ 
+ Effective material
+ 
+ 
+ 
+ 
+ Improve freshness, enhance softness, and extend shelf life.
+ 
+ 
+ Dosage
+Aspect: free flowing powder  
+Color: white -cream  
+ Physicochemical
+Moistur
+
+  R3: score=0.4736  source=GEBAKE-Amyl-TDS.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: s based on our current knowledge and 
+experience. It is intended solely as a general guideline for the handling, storage, and application 
+of the product. GEbake Amyl is developed for bakery use; however , performance may vary 
+depending on flour qua
+
+  >>> VERDICT: PARTIAL — R1 is from correct product but chunk lacks the actual answer
+
+================================================================================
+[S-3] What is the shelf life of GEbake Amyl?
+  Expected: 12 months
+  Correct source: GEBAKE-Amyl-TDS.pdf
+================================================================================
+  R1: score=0.5994  source=GEBAKE-Amyl-TDS.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Technical Data Sheet  
+Product Name:  GEbake Amyl  
+Category:  Food Enzyme – Alpha Amylase  
+ 
+Description of Product  
+GEbake Amyl is a specially formulated Alpha Amylase enzyme designed for bread and yeast -
+raised bakery applications. It enhances 
+
+  R2: score=0.5513  source=TDS-Domax-SF-Bingo-Plus_RV01.pdf
+       WRONG PRODUCT, no answer
+       TEXT: Store away from direct heat & sunlight. Once opened, product has a  
+                                       limited shelf life .  
+                                       FOR INDUSTRIAL USE ONLY. NOT FOR RETAIL SALE.
+
+BAKERY  INGREDIENTS  SINCE  1904 
+
+  R3: score=0.5281  source=GEBAKE-Amyl-TDS.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: s based on our current knowledge and 
+experience. It is intended solely as a general guideline for the handling, storage, and application 
+of the product. GEbake Amyl is developed for bakery use; however , performance may vary 
+depending on flour qua
+
+  >>> VERDICT: PARTIAL — R1 is from correct product but chunk lacks the actual answer
+
+================================================================================
+[S-4] What enzymes are contained in Domax SF Bingo Plus?
+  Expected: Maltogenic Amylase, Xylanase, INS 1100, INS 1104, INS 1102
+  Correct source: TDS-Domax-SF-Bingo-Plus_RV01.pdf
+================================================================================
+  R1: score=0.5194  source=BVZymeTDSAF SX.pdf
+       WRONG PRODUCT, no answer
+       TEXT: VTR&beyond
+No.8,PingbeiRd1,ScienceandTechnologyIndustry
+Zone,Nanping,Zhuhai,Guangdong,China.
+Stresemannstr.25,10963Berlin,Germany
+Tel:86-756-8676888,+49(0)3052014173
+Mail:info@vtrbeyond.com
+Website:www.vtrbeyond.com
+TECHNICALDATASHEET
+BVZymeAFSX®
+Bak
+
+  R2: score=0.4976  source=BVZyme TDS L MAX63.pdf
+       WRONG PRODUCT, no answer
+       TEXT: Product Description
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Increase volume ,fine regular crumb structure,improve stability and tolerance,improve dough handling.VTR&beyond 
+No.8, Pingbei Rd1, Science and Technology Industry 
+Zone, Nanping, Zhuhai , 
+
+  R3: score=0.4837  source=TDS-Domax-SF-Bingo-Plus_RV01.pdf
+       CORRECT + HAS ANSWER [PDF VERIFIED]
+       TEXT: egory              : 7.1.6 (Proprietary Food)  
+ 
+Ingredients                   : Maize Starch, Anticaking Agent (INS 170(i)), Antioxidant (INS 300),   
+                                          Enzymes (INS 1100, Maltogenic Amylase, Xylanase, INS 11
+
+  >>> VERDICT: PARTIAL — Answer found in R3 (not R1)
+
+================================================================================
+[S-5] What is the dosage for Domax SF Bingo Plus?
+  Expected: 50-150 gm / 100Kg Flour
+  Correct source: TDS-Domax-SF-Bingo-Plus_RV01.pdf
+================================================================================
+  R1: score=0.6707  source=TDS-Domax-SF-Bingo-Plus_RV01.pdf
+       CORRECT + HAS ANSWER [PDF VERIFIED]
+       TEXT: ted Dosage        : 50 – 150 gm / 100Kg Flour  
+ 
+Product Application     : Domax SF Bingo  Plus Bread Improver  can be used in various bread recipes  
+                                          by blending it into dry ingredients while making the bre
+
+  R2: score=0.5080  source=acide ascorbique.pdf
+       WRONG PRODUCT (false positive!)
+       TEXT: on en endroit sec 
+ 
+Dosages Recommandés (ppm*)  
+*ppm = parties par million = g/tonne de farine 
+Type de Production Dosage (ppm) Observations 
+Panification directe standard 20-60 Production classique 
+Panification avec pousse 
+lente 60-80 Meilleure 
+
+  R3: score=0.4748  source=acide ascorbique.pdf
+       WRONG PRODUCT (false positive!)
+       TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 k
+
+  >>> VERDICT: FULL HIT — R1 is from correct product AND contains the answer
+
+================================================================================
+[S-6] What is the recommended dosage for Tigris Gold?
+  Expected: 0.5% on flour weight
+  Correct source: Tigris Gold 0.5 Improver PF 12.5kg.pdf
+================================================================================
+  R1: score=0.4274  source=acide ascorbique.pdf
+       WRONG PRODUCT, no answer
+       TEXT: r une balance de précision (tolérance ±5%) 
+2. 2. Incorporation : Ajouter au mélange d'ingrédients secs AVANT hydratation
+
+3. 3. Alternative : Diluer dans une petite quantité d'eau (solution 1-2%) 
+4. 4. Temps d'action : 5-15 minutes après incorporat
+
+  R2: score=0.4191  source=acide ascorbique.pdf
+       WRONG PRODUCT, no answer
+       TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 k
+
+  R3: score=0.4132  source=Tigris Gold 0.5 Improver PF 12.5kg.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Description  Appearance  
+Colour    Off-white 
+Physical Aspect    Powder
+
+Technical Data Sheet 
+Tigris Gold 0.5% PF bag 12.5Kg 
+Material:  4010085  EAN-code:  5410687118892 Bag  
+Commodity Code: 19012000   
+Data Sheet Version:  1.0  Valid from (produ
+
+  >>> VERDICT: MISS — Correct product not in top-3 or answer not present
+
+================================================================================
+[S-7] What is the ascorbic acid content in Tigris Gold?
+  Expected: Ascorbic acid (E300) in ingredient list
+  Correct source: Tigris Gold 0.5 Improver PF 12.5kg.pdf
+================================================================================
+  R1: score=0.5640  source=Tigris Gold 0.5 Improver PF 12.5kg.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Total saturated fatty acids (SAFA) 15,8 g 
+     Total mono-unsaturated fatty acids (MUFA) 0,7 g 
+     Total poly-unsaturated fatty acids (PUFA) 0,8 g 
+     Trans fatty acids < 1 % 
+Total carbohydrates 52,0 g 
+     Total starch 50,9 g 
+     Total suga
+
+  R2: score=0.5189  source=Tigris Gold 0.5 Improver PF 12.5kg.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Description  Appearance  
+Colour    Off-white 
+Physical Aspect    Powder
+
+Technical Data Sheet 
+Tigris Gold 0.5% PF bag 12.5Kg 
+Material:  4010085  EAN-code:  5410687118892 Bag  
+Commodity Code: 19012000   
+Data Sheet Version:  1.0  Valid from (produ
+
+  R3: score=0.4912  source=fiche_technique_acide_ascorbique.pdf
+       WRONG PRODUCT, no answer
+       TEXT: ide sulphurique pendant 24 heures (méthode de Ph. Eur.I ou Ph.IX) 99 % au minimum Teinte (à 5% dans l'eau) incolore pH (solution aqueuse à 2 %) 2,0 - 2,8 Poids moléclaire 176.13 Intervalle de fusion avec décomposition 189 à 193°C Humidité 0,4 % au ma
+
+  >>> VERDICT: PARTIAL — R1 is from correct product but chunk lacks the actual answer
+
+================================================================================
+[S-8] What is O-TENTIC DURUM and what is it used for?
+  Expected: Active bakery component based on sourdough, Mediterranean taste
+  Correct source: datablad_378600.pdf
+================================================================================
+  R1: score=0.5681  source=datablad_378600.pdf
+       CORRECT + HAS ANSWER [PDF VERIFIED]
+       TEXT: Technical Data Sheet  
+O-TENTIC DURUM  
+Material : 4100276  EAN -code : 5410687019946 Car  
+Commodity Code : 21021031  EAN -code : 5410687019946 UCA  
+Data Sheet Version : 1.1 Valid from (production date) : 06.10.2020  
+ 
+ 
+ 
+REG_WORLD  / 00009400026
+
+  R2: score=0.3810  source=datablad_378600.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: its use and the protection of the environment.  
+Controlled document: Version: 2.0 - Last modified date: 22/10/2020 16:11:15
+
+  R3: score=0.3311  source=datablad_378600.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: otal poly -unsaturated fatty acids (PUFA)  2,1 g 
+     Trans fatty acids  0 % 
+Total carbohydrates  46,7 g 
+     Total starch  43,4 g 
+     Total sugars  3,3 g 
+     Total polyols  0,0 g 
+Total proteins  23,9 g 
+Total fibres  8,1 g 
+Organic acids  5,
+
+  >>> VERDICT: FULL HIT — R1 is from correct product AND contains the answer
+
+================================================================================
+[S-9] What is the dosage of O-TENTIC DURUM?
+  Expected: 4% on flour weight
+  Correct source: datablad_378600.pdf
+================================================================================
+  R1: score=0.5160  source=acide ascorbique.pdf
+       WRONG PRODUCT, no answer
+       TEXT: on en endroit sec 
+ 
+Dosages Recommandés (ppm*)  
+*ppm = parties par million = g/tonne de farine 
+Type de Production Dosage (ppm) Observations 
+Panification directe standard 20-60 Production classique 
+Panification avec pousse 
+lente 60-80 Meilleure 
+
+  R2: score=0.4669  source=acide ascorbique.pdf
+       WRONG PRODUCT, no answer
+       TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 k
+
+  R3: score=0.4536  source=datablad_378600.pdf
+       CORRECT PRODUCT but NO ANSWER in chunk
+       TEXT: Technical Data Sheet  
+O-TENTIC DURUM  
+Material : 4100276  EAN -code : 5410687019946 Car  
+Commodity Code : 21021031  EAN -code : 5410687019946 UCA  
+Data Sheet Version : 1.1 Valid from (production date) : 06.10.2020  
+ 
+ 
+ 
+REG_WORLD  / 00009400026
+
+  >>> VERDICT: MISS — Correct product not in top-3 or answer not present
+
+================================================================================
+[S-10] Quelle est la dose recommandée d'acide ascorbique ?
+  Expected: 20-60 ppm standard, up to 300 ppm max
+  Correct source: fiche_technique_acide_ascorbique.pdf, acide ascorbique.pdf
+================================================================================
+  R1: score=0.5691  source=fiche_technique_acide_ascorbique.pdf
+       CORRECT + HAS ANSWER [PDF VERIFIED]
+       TEXT: ________________________________________________________________________________  
+ Fiche Technique  CO-SP-004 ACIDE ASCORBIQUE E300 Acide L (+)-ascorbique / Vitamine C CARACTERES GENERAUX Spécificité organoleptique - Aspect physique Cristaux blancs 
+
+  R2: score=0.5489  source=acide ascorbique.pdf
+       CORRECT + HAS ANSWER [PDF VERIFIED]
+       TEXT: Acide Ascorbique (E300) 
+Améliorant de Panification  
+ 
+Résumé Général  
+L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme 
+améliorant de panification pour renforcer la qualité des pains, biscuits et produits de
+
+  R3: score=0.5416  source=fiche_technique_acide_ascorbique.pdf
+       CORRECT + HAS ANSWER [PDF VERIFIED]
+       TEXT: f et n'impliquent aucun engagement de notre part. Nous nous réservons le droit de modifier ces données suivant l'évolution de nos produits.  16.02.06/SKP/FT-Acide ascorbique E300
+
+  >>> VERDICT: FULL HIT — R1 is from correct product AND contains the answer
+
+
+====================================================================================================
+WINNING SOLUTION — SCALABILITY ANSWER-HELPFULNESS SUMMARY
+====================================================================================================
+  S-1: [PART] R1_correct=True  | R1 is from correct product but chunk lacks the actual answer
+  S-2: [PART] R1_correct=True  | R1 is from correct product but chunk lacks the actual answer
+  S-3: [PART] R1_correct=True  | R1 is from correct product but chunk lacks the actual answer
+  S-4: [PART] R1_correct=False | Answer found in R3 (not R1)
+  S-5: [FULL] R1_correct=True  | R1 is from correct product AND contains the answer
+  S-6: [MISS] R1_correct=False | Correct product not in top-3 or answer not present
+  S-7: [PART] R1_correct=True  | R1 is from correct product but chunk lacks the actual answer
+  S-8: [FULL] R1_correct=True  | R1 is from correct product AND contains the answer
+  S-9: [MISS] R1_correct=False | Correct product not in top-3 or answer not present
+  S-10: [FULL] R1_correct=True  | R1 is from correct product AND contains the answer
+
+  Full hits:        3/10
+  Partial:          5/10
+  False positives:  0/10
+  Miss:             2/10
+  R1 correct prod:  7/10
+
+====================================================================================================
+COMPARISON: ALL THREE SYSTEMS (Answer Helpfulness on Scalability)
+====================================================================================================
+
+  System         | Full Hits | Partial | False Pos | Miss | R1 Correct Product
+  ------------------------------------------------------------------------------
+  Winner         |         3 |       5 |         0 |    2 | 7/10
+  Noobmaster     |         6 |       4 |         0 |    0 | 10/10
+  Emgam          |         3 |       1 |         2 |    4 | 6/10
+
+  Noobmaster data from scale_manual_verify.py:
+    Full hits: S-2, S-5, S-7, S-8, S-9, S-10 (6)
+    Partial: S-1, S-3, S-4, S-6 (4 — right product, answer incomplete)
+    All 10/10 returned correct product in R1
+
+  Emgam data from scale_manual_verify.py:
+    True hits: S-4, S-8, S-10 (3)
+    Partial: S-6 (1)
+    False positives: S-1, S-5 (2)
+    Miss: S-2, S-3, S-7, S-9 (4)
+    Only 6/10 returned correct product in R1
+
+====================================================================================================
+KEY FINDINGS
+====================================================================================================
+
+  1. PRODUCT RETRIEVAL ACCURACY:
+     - Noobmaster: 10/10 correct product in R1 (entity-centric chunks anchor by product name)
+     - Winner:     7/10 correct product in R1 (500-char sliding window, no product anchoring)
+     - Emgam:      6/10 correct product in R1 (fixed-size chunks, no anchoring)
+
+  2. ANSWER COMPLETENESS:
+     - Noobmaster: 6 full + 4 partial = 10/10 useful answers (never returns wrong product)
+     - Winner:     3 full + 5 partial = 8/10 useful, 0 false positives
+     - Emgam:      3 full + 1 partial = 4/10 useful, 2 false positives
+
+  3. WHY FIXED-SIZE CHUNKING FAILS AT SCALE:
+     The winner's 500-char sliding window splits PDFs without product-name anchoring.
+     When new products are added, chunks from different PDFs compete for the same
+     query, and the system often returns fragments from the WRONG product.
+     Noobmaster's entity-centric chunks always prefix the product name, ensuring
+     correct retrieval even as the corpus grows.

@@ -1,0 +1,127 @@
+
+================================================================================
+[S-1] What is the recommended dosage of GEbake Amyl?
+================================================================================
+  R1: score=0.7388
+      TEXT: GEBAKE Amyl (alpha-amylase): dosage depends on: o Flour quality and starch content o Bread type and process (straight dough, sponge, or no-time dough) o Desired volume, texture, and shelf-life • Final optimization recommended through pilot trials. Specifications Parameter Specification Physical Form
+  R2: score=0.6665
+      TEXT: GEBAKE Amyl (alpha-amylase): application trials to confirm suitability. Improper handling or
+  R3: score=0.6287
+      TEXT: BVZyme A SOFT305 (maltogenic amylase) dosage for bakery: General dosage: rang e 15-50 ppm,suggest.
+  >>> HIT=False  top1_score=0.7388
+
+
+================================================================================
+[S-2] What is the optimal pH range for GEbake Amyl?
+================================================================================
+  R1: score=0.7217
+      TEXT: GEBAKE Amyl (alpha-amylase): Activity: As per COA Moisture Content ≤ 8% (powder form) pH Range (optimum) 5.5 – 6.5 Temperature Stability Active up to 65 °C (before baking) Solubility Water-soluble.
+  R2: score=0.7056
+      TEXT: GEBAKE Amyl (alpha-amylase): Activity As per COA Moisture Content ≤ 8% (powder form) pH Range (optimum) 5.5 – 6.5 Temperature Stability Active up to 65 °C (before baking) Solubility Water-soluble
+  R3: score=0.6705
+      TEXT: GEBAKE Amyl (alpha-amylase): dosage depends on: o Flour quality and starch content o Bread type and process (straight dough, sponge, or no-time dough) o Desired volume, texture, and shelf-life • Final optimization recommended through pilot trials. Specifications Parameter Specification Physical Form
+  >>> HIT=True  top1_score=0.7217
+
+
+================================================================================
+[S-3] What is the shelf life of GEbake Amyl?
+================================================================================
+  R1: score=0.8101
+      TEXT: GEBAKE Amyl (alpha-amylase) storage conditions and shelf life: Instructions • Store in a cool, dry place away from sunlight and heat sources. • Recommended.
+  R2: score=0.7018
+      TEXT: GEBAKE Amyl (alpha-amylase): Storage Instructions • Store in a cool, dry place away from sunlight and heat sources. • Recommended
+  >>> HIT=False  top1_score=0.8101
+
+
+================================================================================
+[S-4] What enzymes are contained in Domax SF Bingo Plus?
+================================================================================
+  R1: score=0.6236
+      TEXT: Domax SF Bingo Plus RV01 (glucose oxidase): Product: Domax SF Bingo Plus Bread Improver delivers ultimate bread quality with a low.
+  R2: score=0.5855
+      TEXT: Domax SF Bingo Plus RV01 (glucose oxidase): Product Description Domax SF Bingo Plus Bread Improver delivers ultimate bread quality with a low
+  R3: score=0.5812
+      TEXT: Domax SF Bingo Plus RV01 (glucose oxidase): Storage Store in cool (<25°C), Dry & Hygienic Conditions. Store away from direct heat & sunlight. Once opened, product has a limited shelf life. FOR INDUSTRIAL USE ONLY. NOT FOR RETAIL SALE. Revision No:01 Issue Date: 04/07/2024 INDO BAKELS PVT. LTD. Email
+  >>> HIT=False  top1_score=0.6236
+
+
+================================================================================
+[S-5] What is the dosage for Domax SF Bingo Plus?
+================================================================================
+  R1: score=0.6787
+      TEXT: Domax SF Bingo Plus RV01 (glucose oxidase): Dosage 50 – 150 gm / 100Kg Flour Product
+  R2: score=0.6356
+      TEXT: Domax SF Bingo Plus RV01 (glucose oxidase): dosage , making it an economical choice specially developed for the Indian market. It provides optimum results in various doughs and dough mixers. Benefits: • Prolonged Softness and Shelf Life: Keeps bread fresh and soft for longer. • Improved Texture and 
+  R3: score=0.5851
+      TEXT: Domax SF Bingo Plus RV01 (glucose oxidase) function in bakery: Domax SF Bingo Plus Bread Improver can be used in various bread recipes by blending it into dry ingredients while making the bread. Shelf life : 12 Months.
+  >>> HIT=True  top1_score=0.6787
+
+
+================================================================================
+[S-6] What is the recommended dosage for Tigris Gold?
+================================================================================
+  R1: score=0.5669
+      TEXT: Tigris Gold 0.5 Improver PF 12.5kg (glucose oxidase): packaging is certified suitable for contact with food, and complies with relevant legislation.
+  R2: score=0.5543
+      TEXT: Tigris Gold 0.5 Improver PF 12.5kg (glucose oxidase) storage conditions and shelf life: Conditions after opening: Properly close the.
+  >>> HIT=True  top1_score=0.5669
+
+
+================================================================================
+[S-7] What is the ascorbic acid content in Tigris Gold?
+================================================================================
+  R1: score=0.6296
+      TEXT: Tigris Gold 0.5 Improver PF 12.5kg (glucose oxidase): Product: Concentrated all-purpose bread improver Usage Information Usage rate / recipe 0.5% on flour weight Legal Declaration Legal Name: Bakery improver Country of Origin: GB Declaration advice: See ingredient list. Enzymes not declared. Ingredi
+  R2: score=0.6042
+      TEXT: Tigris Gold 0.5 Improver PF 12.5kg (glucose oxidase) storage conditions and shelf life: Conditions after opening: Properly close the.
+  >>> HIT=True  top1_score=0.6296
+
+
+================================================================================
+[S-8] What is O-TENTIC DURUM and what is it used for?
+================================================================================
+  R1: score=0.7127
+      TEXT: datablad 378600 (enzyme): Product: O-tentic Durum is an active bakery component based on sourdough. It is characterized by a typical Mediterranean taste profile, and by such adapted to make premium authentic breads. Usage Information Usage rate / recipe 4 % on flour weight with addition of water and
+  R2: score=0.7108
+      TEXT: datablad 378600 (enzyme): Product Description O-tentic Durum is an active bakery component based on sourdough. It is characterized by a typical Mediterranean taste profile, and by such adapted to make premium authentic breads. Usage Information Usage rate / recipe 4 % on flour weight with addition o
+  >>> HIT=True  top1_score=0.7127
+
+
+================================================================================
+[S-9] What is the dosage of O-TENTIC DURUM?
+================================================================================
+  R1: score=0.5371
+      TEXT: datablad 378600 (enzyme): Product Description O-tentic Durum is an active bakery component based on sourdough. It is characterized by a typical Mediterranean taste profile, and by such adapted to make premium authentic breads. Usage Information Usage rate / recipe 4 % on flour weight with addition o
+  R2: score=0.5337
+      TEXT: datablad 378600 (enzyme): Product: O-tentic Durum is an active bakery component based on sourdough. It is characterized by a typical Mediterranean taste profile, and by such adapted to make premium authentic breads. Usage Information Usage rate / recipe 4 % on flour weight with addition of water and
+  >>> HIT=True  top1_score=0.5371
+
+
+================================================================================
+[S-10] Quelle est la dose recommandée d'acide ascorbique ?
+================================================================================
+  R1: score=0.6972
+      TEXT: Recommended dosage of ascorbic acid (vitamin C, E300) for bakery: 50-75 ppm on flour.
+  R2: score=0.6937
+      TEXT: Dosage acide ascorbique (vitamine C, E300) boulangerie panification : 50-75 ppm.
+  R3: score=0.6461
+      TEXT: À quoi sert l'acide ascorbique en boulangerie ? L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme améliorant de panification pour renforcer la qualité des pains, biscuits et produits de boulangerie. Propriétés Principales  Action oxydante : Renforce le gluten 
+  >>> HIT=True  top1_score=0.6972
+
+
+================================================================================
+NOOBMASTER SCALABILITY SUMMARY
+================================================================================
+  S-1   : score=0.7388  MISS | What is the recommended dosage of GEbake Amyl?
+  S-2   : score=0.7217  OK   | What is the optimal pH range for GEbake Amyl?
+  S-3   : score=0.8101  MISS | What is the shelf life of GEbake Amyl?
+  S-4   : score=0.6236  MISS | What enzymes are contained in Domax SF Bingo Plus?
+  S-5   : score=0.6787  OK   | What is the dosage for Domax SF Bingo Plus?
+  S-6   : score=0.5669  OK   | What is the recommended dosage for Tigris Gold?
+  S-7   : score=0.6296  OK   | What is the ascorbic acid content in Tigris Gold?
+  S-8   : score=0.7127  OK   | What is O-TENTIC DURUM and what is it used for?
+  S-9   : score=0.5371  OK   | What is the dosage of O-TENTIC DURUM?
+  S-10  : score=0.6972  OK   | Quelle est la dose recommandée d'acide ascorbique ?
+
+  Hits: 7/10
+  Avg top-1 score: 0.6716

@@ -1,0 +1,383 @@
+
+================================================================================
+[S-1] What is the recommended dosage of GEbake Amyl?
+================================================================================
+  R1: score=0.5536  source=GEBAKE-Amyl-TDS.pdf
+      TEXT: Technical Data Sheet  
+Product Name:  GEbake Amyl  
+Category:  Food Enzyme – Alpha Amylase  
+ 
+Description of Product  
+GEbake Amyl is a specially formulated Alpha Amylase enzyme designed for bread and yeast -
+raised bakery applications. It enhances dough fermentation, improves loaf volume, provides
+  R2: score=0.4806  source=acide ascorbique.pdf
+      TEXT: on en endroit sec 
+ 
+Dosages Recommandés (ppm*)  
+*ppm = parties par million = g/tonne de farine 
+Type de Production Dosage (ppm) Observations 
+Panification directe standard 20-60 Production classique 
+Panification avec pousse 
+lente 60-80 Meilleure régularité  
+Blocage froid positif (2°C) 80-100 Re
+  R3: score=0.4571  source=acide ascorbique.pdf
+      TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 kg 5 g 7,5 g 10 g 15 g 
+500 kg 25 g 37,5 g 50 g 75 
+  >>> HIT=True  top1_score=0.5536
+
+
+================================================================================
+[S-2] What is the optimal pH range for GEbake Amyl?
+================================================================================
+  R1: score=0.5967  source=GEBAKE-Amyl-TDS.pdf
+      TEXT: Technical Data Sheet  
+Product Name:  GEbake Amyl  
+Category:  Food Enzyme – Alpha Amylase  
+ 
+Description of Product  
+GEbake Amyl is a specially formulated Alpha Amylase enzyme designed for bread and yeast -
+raised bakery applications. It enhances dough fermentation, improves loaf volume, provides
+  R2: score=0.4785  source=BVZyme TDS A FRESH202.pdf
+      TEXT: Product Description
+Enzyme preparation based on Maltogenic Amylase  
+ 
+ 
+ Effective material
+ 
+ 
+ 
+ 
+ Improve freshness, enhance softness, and extend shelf life.
+ 
+ 
+ Dosage
+Aspect: free flowing powder  
+Color: white -cream  
+ Physicochemical
+Moisture: <15%  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ VTR&beyond 
+No.8, Pingbe
+  R3: score=0.4736  source=GEBAKE-Amyl-TDS.pdf
+      TEXT: s based on our current knowledge and 
+experience. It is intended solely as a general guideline for the handling, storage, and application 
+of the product. GEbake Amyl is developed for bakery use; however , performance may vary 
+depending on flour quality, recipe, and processing conditions.  
+Geocon 
+  >>> HIT=False  top1_score=0.5967
+
+
+================================================================================
+[S-3] What is the shelf life of GEbake Amyl?
+================================================================================
+  R1: score=0.5994  source=GEBAKE-Amyl-TDS.pdf
+      TEXT: Technical Data Sheet  
+Product Name:  GEbake Amyl  
+Category:  Food Enzyme – Alpha Amylase  
+ 
+Description of Product  
+GEbake Amyl is a specially formulated Alpha Amylase enzyme designed for bread and yeast -
+raised bakery applications. It enhances dough fermentation, improves loaf volume, provides
+  R2: score=0.5513  source=TDS-Domax-SF-Bingo-Plus_RV01.pdf
+      TEXT: Store away from direct heat & sunlight. Once opened, product has a  
+                                       limited shelf life .  
+                                       FOR INDUSTRIAL USE ONLY. NOT FOR RETAIL SALE.
+
+BAKERY  INGREDIENTS  SINCE  1904                                                   
+  R3: score=0.5281  source=GEBAKE-Amyl-TDS.pdf
+      TEXT: s based on our current knowledge and 
+experience. It is intended solely as a general guideline for the handling, storage, and application 
+of the product. GEbake Amyl is developed for bakery use; however , performance may vary 
+depending on flour quality, recipe, and processing conditions.  
+Geocon 
+  >>> HIT=False  top1_score=0.5994
+
+
+================================================================================
+[S-4] What enzymes are contained in Domax SF Bingo Plus?
+================================================================================
+  R1: score=0.5194  source=BVZymeTDSAF SX.pdf
+      TEXT: VTR&beyond
+No.8,PingbeiRd1,ScienceandTechnologyIndustry
+Zone,Nanping,Zhuhai,Guangdong,China.
+Stresemannstr.25,10963Berlin,Germany
+Tel:86-756-8676888,+49(0)3052014173
+Mail:info@vtrbeyond.com
+Website:www.vtrbeyond.com
+TECHNICALDATASHEET
+BVZymeAFSX®
+BakeryEnzyme
+ProductDescription
+Enzymepreparationbase
+  R2: score=0.4976  source=BVZyme TDS L MAX63.pdf
+      TEXT: Product Description
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Increase volume ,fine regular crumb structure,improve stability and tolerance,improve dough handling.VTR&beyond 
+No.8, Pingbei Rd1, Science and Technology Industry 
+Zone, Nanping, Zhuhai , Guangdong, China. 
+Stresemann str.25,10963 Berlin,
+  R3: score=0.4837  source=TDS-Domax-SF-Bingo-Plus_RV01.pdf
+      TEXT: egory              : 7.1.6 (Proprietary Food)  
+ 
+Ingredients                   : Maize Starch, Anticaking Agent (INS 170(i)), Antioxidant (INS 300),   
+                                          Enzymes (INS 1100, Maltogenic Amylase, Xylanase, INS 1104, INS 1102)  
+ 
+Physical  Appearance   : Creamy 
+  >>> HIT=True  top1_score=0.5194
+
+
+================================================================================
+[S-5] What is the dosage for Domax SF Bingo Plus?
+================================================================================
+  R1: score=0.6707  source=TDS-Domax-SF-Bingo-Plus_RV01.pdf
+      TEXT: ted Dosage        : 50 – 150 gm / 100Kg Flour  
+ 
+Product Application     : Domax SF Bingo  Plus Bread Improver  can be used in various bread recipes  
+                                          by blending it into dry ingredients while making the bread . 
+  
+Shelf  life                        : 12 M
+  R2: score=0.5080  source=acide ascorbique.pdf
+      TEXT: on en endroit sec 
+ 
+Dosages Recommandés (ppm*)  
+*ppm = parties par million = g/tonne de farine 
+Type de Production Dosage (ppm) Observations 
+Panification directe standard 20-60 Production classique 
+Panification avec pousse 
+lente 60-80 Meilleure régularité  
+Blocage froid positif (2°C) 80-100 Re
+  R3: score=0.4748  source=acide ascorbique.pdf
+      TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 kg 5 g 7,5 g 10 g 15 g 
+500 kg 25 g 37,5 g 50 g 75 
+  >>> HIT=True  top1_score=0.6707
+
+
+================================================================================
+[S-6] What is the recommended dosage for Tigris Gold?
+================================================================================
+  R1: score=0.4274  source=acide ascorbique.pdf
+      TEXT: r une balance de précision (tolérance ±5%) 
+2. 2. Incorporation : Ajouter au mélange d'ingrédients secs AVANT hydratation
+
+3. 3. Alternative : Diluer dans une petite quantité d'eau (solution 1-2%) 
+4. 4. Temps d'action : 5-15 minutes après incorporation 
+5. 5. Température : Efficacité optimale à 25-
+  R2: score=0.4191  source=acide ascorbique.pdf
+      TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 kg 5 g 7,5 g 10 g 15 g 
+500 kg 25 g 37,5 g 50 g 75 
+  R3: score=0.4132  source=Tigris Gold 0.5 Improver PF 12.5kg.pdf
+      TEXT: Description  Appearance  
+Colour    Off-white 
+Physical Aspect    Powder
+
+Technical Data Sheet 
+Tigris Gold 0.5% PF bag 12.5Kg 
+Material:  4010085  EAN-code:  5410687118892 Bag  
+Commodity Code: 19012000   
+Data Sheet Version:  1.0  Valid from (production date): 15.06.2018  
+ 
+ 
+ 
+ 
+REG_WORLD / 0000
+  >>> HIT=True  top1_score=0.4274
+
+
+================================================================================
+[S-7] What is the ascorbic acid content in Tigris Gold?
+================================================================================
+  R1: score=0.5640  source=Tigris Gold 0.5 Improver PF 12.5kg.pdf
+      TEXT: Total saturated fatty acids (SAFA) 15,8 g 
+     Total mono-unsaturated fatty acids (MUFA) 0,7 g 
+     Total poly-unsaturated fatty acids (PUFA) 0,8 g 
+     Trans fatty acids < 1 % 
+Total carbohydrates 52,0 g 
+     Total starch 50,9 g 
+     Total sugars 1,0 g 
+Total proteins 6,4 g 
+Total fibres 2,1 g
+  R2: score=0.5189  source=Tigris Gold 0.5 Improver PF 12.5kg.pdf
+      TEXT: Description  Appearance  
+Colour    Off-white 
+Physical Aspect    Powder
+
+Technical Data Sheet 
+Tigris Gold 0.5% PF bag 12.5Kg 
+Material:  4010085  EAN-code:  5410687118892 Bag  
+Commodity Code: 19012000   
+Data Sheet Version:  1.0  Valid from (production date): 15.06.2018  
+ 
+ 
+ 
+ 
+REG_WORLD / 0000
+  R3: score=0.4912  source=fiche_technique_acide_ascorbique.pdf
+      TEXT: ide sulphurique pendant 24 heures (méthode de Ph. Eur.I ou Ph.IX) 99 % au minimum Teinte (à 5% dans l'eau) incolore pH (solution aqueuse à 2 %) 2,0 - 2,8 Poids moléclaire 176.13 Intervalle de fusion avec décomposition 189 à 193°C Humidité 0,4 % au maximum Cendres sulfatées 0,1% au maximum Métaux lou
+  >>> HIT=False  top1_score=0.5640
+
+
+================================================================================
+[S-8] What is O-TENTIC DURUM and what is it used for?
+================================================================================
+  R1: score=0.5681  source=datablad_378600.pdf
+      TEXT: Technical Data Sheet  
+O-TENTIC DURUM  
+Material : 4100276  EAN -code : 5410687019946 Car  
+Commodity Code : 21021031  EAN -code : 5410687019946 UCA  
+Data Sheet Version : 1.1 Valid from (production date) : 06.10.2020  
+ 
+ 
+ 
+REG_WORLD  / 000094000267  
+Page 1/5 
+www.puratos.com  Print date: 6/10/20
+  R2: score=0.3810  source=datablad_378600.pdf
+      TEXT: its use and the protection of the environment.  
+Controlled document: Version: 2.0 - Last modified date: 22/10/2020 16:11:15
+  R3: score=0.3311  source=datablad_378600.pdf
+      TEXT: otal poly -unsaturated fatty acids (PUFA)  2,1 g 
+     Trans fatty acids  0 % 
+Total carbohydrates  46,7 g 
+     Total starch  43,4 g 
+     Total sugars  3,3 g 
+     Total polyols  0,0 g 
+Total proteins  23,9 g 
+Total fibres  8,1 g 
+Organic acids  5,0 g 
+Alcohol (ethanol)  0,0 g 
+Moisture  6,0 g 
+As
+  >>> HIT=True  top1_score=0.5681
+
+
+================================================================================
+[S-9] What is the dosage of O-TENTIC DURUM?
+================================================================================
+  R1: score=0.5160  source=acide ascorbique.pdf
+      TEXT: on en endroit sec 
+ 
+Dosages Recommandés (ppm*)  
+*ppm = parties par million = g/tonne de farine 
+Type de Production Dosage (ppm) Observations 
+Panification directe standard 20-60 Production classique 
+Panification avec pousse 
+lente 60-80 Meilleure régularité  
+Blocage froid positif (2°C) 80-100 Re
+  R2: score=0.4669  source=acide ascorbique.pdf
+      TEXT: résents 
+Biscuits/Crackers  30-50 Dosage réduit  
+Dosage maximum autorisé 300 UE/France/Belgique
+
+Table de Conversion Rapide (en grammes)  
+Poids Farine  50 ppm 75 ppm 100 ppm 150 ppm 
+10 kg 0,5 g 0,75 g 1 g 1,5 g 
+50 kg 2,5 g 3,75 g 5 g 7,5 g 
+100 kg 5 g 7,5 g 10 g 15 g 
+500 kg 25 g 37,5 g 50 g 75 
+  R3: score=0.4536  source=datablad_378600.pdf
+      TEXT: Technical Data Sheet  
+O-TENTIC DURUM  
+Material : 4100276  EAN -code : 5410687019946 Car  
+Commodity Code : 21021031  EAN -code : 5410687019946 UCA  
+Data Sheet Version : 1.1 Valid from (production date) : 06.10.2020  
+ 
+ 
+ 
+REG_WORLD  / 000094000267  
+Page 1/5 
+www.puratos.com  Print date: 6/10/20
+  >>> HIT=True  top1_score=0.5160
+
+
+================================================================================
+[S-10] Quelle est la dose recommandée d'acide ascorbique ?
+================================================================================
+  R1: score=0.5691  source=fiche_technique_acide_ascorbique.pdf
+      TEXT: ________________________________________________________________________________  
+ Fiche Technique  CO-SP-004 ACIDE ASCORBIQUE E300 Acide L (+)-ascorbique / Vitamine C CARACTERES GENERAUX Spécificité organoleptique - Aspect physique Cristaux blancs ou légèrement jaunâtre, pratiquement inodore et à 
+  R2: score=0.5489  source=acide ascorbique.pdf
+      TEXT: Acide Ascorbique (E300) 
+Améliorant de Panification  
+ 
+Résumé Général  
+L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme 
+améliorant de panification pour renforcer la qualité des pains, biscuits et produits de 
+boulangerie. 
+Propriétés Principales  
+ Action 
+  R3: score=0.5416  source=fiche_technique_acide_ascorbique.pdf
+      TEXT: f et n'impliquent aucun engagement de notre part. Nous nous réservons le droit de modifier ces données suivant l'évolution de nos produits.  16.02.06/SKP/FT-Acide ascorbique E300
+  >>> HIT=True  top1_score=0.5691
+
+
+================================================================================
+WINNING SOLUTION (Double_A) SCALABILITY SUMMARY
+================================================================================
+  S-1   : score=0.5536  OK   | What is the recommended dosage of GEbake Amyl?
+  S-2   : score=0.5967  MISS | What is the optimal pH range for GEbake Amyl?
+  S-3   : score=0.5994  MISS | What is the shelf life of GEbake Amyl?
+  S-4   : score=0.5194  OK   | What enzymes are contained in Domax SF Bingo Plus?
+  S-5   : score=0.6707  OK   | What is the dosage for Domax SF Bingo Plus?
+  S-6   : score=0.4274  OK   | What is the recommended dosage for Tigris Gold?
+  S-7   : score=0.5640  MISS | What is the ascorbic acid content in Tigris Gold?
+  S-8   : score=0.5681  OK   | What is O-TENTIC DURUM and what is it used for?
+  S-9   : score=0.5160  OK   | What is the dosage of O-TENTIC DURUM?
+  S-10  : score=0.5691  OK   | Quelle est la dose recommandée d'acide ascorbique ?
+
+  Hits: 7/10
+  Avg top-1 score: 0.5584
+
+================================================================================
+COMPARISON WITH NOOBMASTER
+================================================================================
+  Noobmaster:       7/10 hits, avg top-1 = 0.6716
+  Winning Solution: 7/10 hits, avg top-1 = 0.5584

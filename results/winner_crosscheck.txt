@@ -1,0 +1,370 @@
+====================================================================================================
+WINNING SOLUTION (AyaZantour/RagProject) FRAGMENT CROSS-CHECK vs PDF SOURCE DATA
+Each fragment's source and claimed values verified against the actual PDF
+====================================================================================================
+
+================================================================================
+[COMP] Améliorant de panification : quelles sont les quantités recommandées d'alpha-amylase, de xylanase et d'acide ascorbique ?
+  Expected data: dosage values for alpha-amylase + xylanase + ascorbic acid
+================================================================================
+
+  R1: score=0.5251 | source=BVZyme TDS A FRESH202.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Product Description Enzyme preparation based on Maltogenic Amylase        Effective material          Improve freshness, enhance softness, and extend shelf life.      Dosage Aspect: free flowing powder   Color: white -cream    Physicochemical Moistur
+
+  R2: score=0.5120 | source=TDS BVzyme HCF MAX64.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: sture: <15%              TECH NICAL DATA SHEET    Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern BVZyme HCF MAX64 ® Bakery Enzyme biotechnology. BVZyme HCF  MAX64 ®used in bakery and br
+
+  R3: score=0.5101 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: cochemical %             TECH NICAL DATA SHEET    Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern BVZyme HCF MAX63 ® Bakery Enzyme biotechnology. 2205Activity XylH/g BVZyme HCF  MAX63 ®A
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+================================================================================
+[FR-1] Quel dosage de lipase pour la panification ?
+  Expected data: lipase dosage
+================================================================================
+
+  R1: score=0.4912 | source=acide ascorbique.pdf
+       NOT RELEVANT
+       TEXT: on en endroit sec    Dosages Recommandés (ppm*)   *ppm = parties par million = g/tonne de farine  Type de Production Dosage (ppm) Observations  Panification directe standard 20-60 Production classique  Panification avec pousse  lente 60-80 Meilleure 
+
+  R2: score=0.4757 | source=acide ascorbique.pdf
+       NOT RELEVANT
+       TEXT: Acide Ascorbique (E300)  Améliorant de Panification     Résumé Général   L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme  améliorant de panification pour renforcer la qualité des pains, biscuits et produits de
+
+  R3: score=0.4704 | source=acide ascorbique.pdf
+       NOT RELEVANT
+       TEXT: uster progressivement selon les résultats  10. 5. Créer des fiches de production avec dosages testés  Stockage et Sécurité   Endroit : Frais, sec, abrité de la lumière  Température : 15-25°C idéalement  Humidité : < 60%  Durée de vie : 18-24 mois (à 
+
+  >>> VERDICT: MISS — No relevant product or data in top-3
+
+================================================================================
+[FR-2] Quel dosage de xylanase en boulangerie ?
+  Expected data: xylanase dosage
+================================================================================
+
+  R1: score=0.4980 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Enzyme preparation based on endo -Product Description xylanase.               Effective material      Optimize Gluten extensibility and gas retention , improve oven spring and loaf volume , increase  volume, increase  tolerance, improve baking perfor
+
+  R2: score=0.4973 | source=acide ascorbique.pdf
+       NOT RELEVANT
+       TEXT: on en endroit sec    Dosages Recommandés (ppm*)   *ppm = parties par million = g/tonne de farine  Type de Production Dosage (ppm) Observations  Panification directe standard 20-60 Production classique  Panification avec pousse  lente 60-80 Meilleure 
+
+  R3: score=0.4944 | source=acide ascorbique.pdf
+       NOT RELEVANT
+       TEXT: xyder si dosage excessif (mie collante, défauts)   Perte totale pendant la cuisson   Sensible à l'humidité et à la lumière    Alternatives et Complémentarité   Alternative  Avantages  Inconvénients   Levain naturel Action douce, saveur Temps long, 
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+================================================================================
+[FR-3] À quoi sert l'acide ascorbique en boulangerie ?
+  Expected data: ascorbic acid purpose/function
+================================================================================
+
+  R1: score=0.5949 | source=acide ascorbique.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Acide Ascorbique (E300)  Améliorant de Panification     Résumé Général   L'acide ascorbique (vitamine C) est un additif alimentaire autorisé (E300) utilisé comme  améliorant de panification pour renforcer la qualité des pains, biscuits et produits de
+       'oxydant' (function): IN FRAGMENT — PDF: VERIFIED
+       'gluten' (function): IN FRAGMENT — PDF: VERIFIED
+       'volume' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.4364 | source=acide ascorbique.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: ation : Idéal pour procédés rapides et contrôlés   Amélioration de la structure : Texture plus fine et miette plus régulière   Couleur de croûte : Amélioration de la coloration à la cuisson   Tolérance à l'apprêt : Augmente la fenêtre de travail e
+
+  R3: score=0.4195 | source=acide ascorbique.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: 4/34/UE)   Autorisé en Tunisie (Normes INNORPI)   Autorisé internationalement (Codex Alimentarius)  Dosage Maximum Autorisé   France/Belgique : 300 ppm  Étiquetage : Obligatoire (E300 ou Acide ascorbique)  Documentation : À conserver (feuille de su
+       'volume' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[FR-4] Quel est l'effet de la xylanase sur le volume du pain ?
+  Expected data: xylanase effect on bread volume
+================================================================================
+
+  R1: score=0.3494 | source=acide ascorbique.pdf
+       NOT RELEVANT
+       TEXT: xyder si dosage excessif (mie collante, défauts)   Perte totale pendant la cuisson   Sensible à l'humidité et à la lumière    Alternatives et Complémentarité   Alternative  Avantages  Inconvénients   Levain naturel Action douce, saveur Temps long, 
+
+  R2: score=0.3265 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Enzyme preparation based on endo -Product Description xylanase.               Effective material      Optimize Gluten extensibility and gas retention , improve oven spring and loaf volume , increase  volume, increase  tolerance, improve baking perfor
+       'volume' (effect): IN FRAGMENT — PDF: VERIFIED
+       'extensib' (gluten effect): IN FRAGMENT — PDF: VERIFIED
+       'oven spring' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.3222 | source=TDS BVzyme HCF MAX64.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Enzyme preparation based on endo -Product Description xylanase.               Effective material      Optimize Gluten extensibility and gas retention , improve oven spring and loaf volume, increase  volume, increase  tolerance , improve baking perfor
+       'volume' (effect): IN FRAGMENT — PDF: VERIFIED
+       'extensib' (gluten effect): IN FRAGMENT — PDF: VERIFIED
+       'oven spring' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+================================================================================
+[EN-1] What is the recommended dosage of alpha-amylase for bread?
+  Expected data: alpha-amylase dosage
+================================================================================
+
+  R1: score=0.5689 | source=BVZyme TDS AF330.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: 2-10 Dosage ppm    Aspect: free flowing powder   Color: white -Organoleptic cream    Physicochemical Moisture: <15%                Fungal αVTR&beyond  No.8, Pingbei Rd1, Science and Technology Industry  Zone, Nanping, Zhuhai , Guangdong, China.  Stre
+       '2-10' (amylase dosage): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.5466 | source=BVZyme TDS AF110.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: TECH NICAL DATA SHEET                    BVZyme A F110 ® Bakery Enzyme  Product Description Enzyme preparation based on amylase     Fungal α-Effective material amylase produced by the fermentation of a selected strain of Aspergillus oryzae.    Activi
+
+  R3: score=0.5403 | source=BVZyme TDS A FRESH202.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Product Description Enzyme preparation based on Maltogenic Amylase        Effective material          Improve freshness, enhance softness, and extend shelf life.      Dosage Aspect: free flowing powder   Color: white -cream    Physicochemical Moistur
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[U-1] What are the storage conditions for BVZyme AF110?
+  Expected data: storage conditions for AF110
+================================================================================
+
+  R1: score=0.4356 | source=BVZyme TDS A FRESH202.pdf
+       WRONG PRODUCT but has similar data (potential false positive)
+       TEXT: ebsite: www.vtrbeyond.com TECH NICAL DATA SHEET   BVZyme A FRESH 202® is an amylolytic enzyme system prepared from selected strains of Bacillus subtilisBVZyme A FRESH 202® Bakery Enzyme ." BVZyme A FRESH 202Activity  ® is designed to improve the fres
+       '20' (temperature): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.4249 | source=BVZymeTDSAF SX.pdf
+       WRONG PRODUCT but has similar data (potential false positive)
+       TEXT: red. Ionizationstatus Withoutirradiationtreatment Packaging Cartonboxof25kg Storage Dateofminimumdurability:24months. Storeinacool,dryplace(below20°C). Lastupdating:05/02/2024
+       'cool' (storage): IN FRAGMENT — PDF: VERIFIED
+       'dry' (storage): IN FRAGMENT — PDF: VERIFIED
+       '20' (temperature): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.4213 | source=TDS L65pdf.pdf
+       WRONG PRODUCT but has similar data (potential false positive)
+       TEXT: ization status  Without irradiation treatment        Package:      Date of minimum durability: 24 months.  Carton box  of 25 kg  Storage Store in a cool, dry place (below 20°C).               VTR&beyond  No.8, Pingbei Rd1, Science and Technology Indu
+       'cool' (storage): IN FRAGMENT — PDF: VERIFIED
+       'dry' (storage): IN FRAGMENT — PDF: VERIFIED
+       '20' (temperature): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: MISS — No relevant product or data in top-3
+
+================================================================================
+[U-2] Quelle est la dose recommandée de transglutaminase ?
+  Expected data: transglutaminase dosage
+================================================================================
+
+  R1: score=0.4197 | source=BVZyme  TG MAX63 TDS.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: n based on Product Description Transglutaminase    BVZyme TG MAX63 ® isenzymatic stystem based on transglutaminase  which produced by fermentions a selected strain Effective material of microorganism.  BVZyme  TG MAX63 ® is used in bakery as a strong
+       'ppm' (dosage unit): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.4059 | source=BVZyme  TG881 TDS(1).pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Description Transglutaminase  Effective material 200U/BVZyme TG881 ® istransglutaminase  which produced by fermentions a selected strain  Activity g Application   Improve the volume,texture,dough elasticity, Increase strengthBVZyme  TG881 ® is used i
+       'ppm' (dosage unit): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.3829 | source=BVZyme  TG MAX63 TDS.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Aspect: free flowing powder Color: white-  white cream Physicochemical Moisture: <15% VTR&beyond  No.8, Pingbei Rd1, Science and Technology Industry  Zone, Nanping, Zhuhai , Guangdong, China.  Stresemann str.25,10963 Berlin, Germany  Tel:  86-756-867
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[U-3] Does BVZyme contain allergens?
+  Expected data: allergen information
+================================================================================
+
+  R1: score=0.5399 | source=BVZyme  TG MAX64 TDS.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: ustries.TECH NICAL DATA SHEET   BVZyme TG MAX64 ® Bakery Enzyme Product Description     BVZyme  TG MAX64 ® is used in bakery as a strong protein cross-linking(connecting residues of the amino acid L-glutamine t   o the amino acid £¨L-lysine)Applicati
+       'gluten' (allergen): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.5191 | source=BVZyme TDS AF220.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: ist of major allergens in Annex II of Regulation  1169/2011, this product contains the following allergen: gluten.   GMO status  In accordance with European Regulations 1829/2003 and 1830/2003, no  specific labeling is required .  Ionization status  
+       'allergen' (allergen info): IN FRAGMENT — PDF: VERIFIED
+       'gluten' (allergen): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.5176 | source=BVZyme TDS A FRESH202.pdf
+       NOT RELEVANT
+       TEXT: ebsite: www.vtrbeyond.com TECH NICAL DATA SHEET   BVZyme A FRESH 202® is an amylolytic enzyme system prepared from selected strains of Bacillus subtilisBVZyme A FRESH 202® Bakery Enzyme ." BVZyme A FRESH 202Activity  ® is designed to improve the fres
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[U-4] What is the optimal pH for xylanase activity?
+  Expected data: xylanase optimal pH
+================================================================================
+
+  R1: score=0.5310 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: cochemical %             TECH NICAL DATA SHEET    Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern BVZyme HCF MAX63 ® Bakery Enzyme biotechnology. 2205Activity XylH/g BVZyme HCF  MAX63 ®A
+
+  R2: score=0.5272 | source=TDS BVzyme HCF MAX64.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: sture: <15%              TECH NICAL DATA SHEET    Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern BVZyme HCF MAX64 ® Bakery Enzyme biotechnology. BVZyme HCF  MAX64 ®used in bakery and br
+
+  R3: score=0.5158 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Enzyme preparation based on endo -Product Description xylanase.               Effective material      Optimize Gluten extensibility and gas retention , improve oven spring and loaf volume , increase  volume, increase  tolerance, improve baking perfor
+       'pH' (pH value): IN FRAGMENT — PDF: NOT FOUND IN PDF
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+================================================================================
+[U-5] How does lipase improve bread texture?
+  Expected data: lipase effect on bread texture
+================================================================================
+
+  R1: score=0.6049 | source=BVZyme TDS L MAX65.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Product Description                                          Increase volume ,fine regular crumb structure,improve stability and tolerance,improve dough handling.VTR&beyond  No.8, Pingbei Rd1, Science and Technology Industry  Zone, Nanping, Zhuhai , 
+       'crumb' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.5910 | source=BVZyme TDS L MAX64.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Product Description                                          Increase volume ,fine regular crumb structure,improve stability and tolerance,improve dough handling.VTR&beyond  No.8, Pingbei Rd1, Science and Technology Industry  Zone, Nanping, Zhuhai , 
+       'crumb' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.5903 | source=BVZyme TDS L MAX63.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Product Description                                          Increase volume ,fine regular crumb structure,improve stability and tolerance,improve dough handling.VTR&beyond  No.8, Pingbei Rd1, Science and Technology Industry  Zone, Nanping, Zhuhai , 
+       'crumb' (effect): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[U-6] What is the shelf life of BVZyme enzymes?
+  Expected data: shelf life
+================================================================================
+
+  R1: score=0.6130 | source=BVZyme TDS A FRESH202.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: ebsite: www.vtrbeyond.com TECH NICAL DATA SHEET   BVZyme A FRESH 202® is an amylolytic enzyme system prepared from selected strains of Bacillus subtilisBVZyme A FRESH 202® Bakery Enzyme ." BVZyme A FRESH 202Activity  ® is designed to improve the fres
+
+  R2: score=0.5857 | source=BVZyme TDS A FRESH303.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: TECH NICAL DATA SHEET   BVZyme A FRESH303 ® Bakery Enzyme  Product Description Enzyme preparation based on Maltogenic Amylase      BVZyme A FRESH303® is an amylolytic enzyme system prepared from selected strains of Bacillus subtilisEffective material
+       'shelf' (shelf life): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.5758 | source=BVZyme TDS A FRESH101.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: TECH NICAL DATA SHEET     BVZyme A FRESH101 ® Bakery Enzyme Product Description Enzyme preparation based on Maltogenic Amylase      BVZyme A FRESH101® is an amylolytic enzyme system prepared from selected strains of Bacillus subtilisEffective materia
+       'shelf' (shelf life): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+================================================================================
+[U-7] Quelle est l'activité enzymatique de l'alpha-amylase ?
+  Expected data: alpha-amylase enzymatic activity
+================================================================================
+
+  R1: score=0.6067 | source=BVZyme TDS A FRESH202.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Product Description Enzyme preparation based on Maltogenic Amylase        Effective material          Improve freshness, enhance softness, and extend shelf life.      Dosage Aspect: free flowing powder   Color: white -cream    Physicochemical Moistur
+
+  R2: score=0.5860 | source=BVZyme TDS AF110.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: TECH NICAL DATA SHEET                    BVZyme A F110 ® Bakery Enzyme  Product Description Enzyme preparation based on amylase     Fungal α-Effective material amylase produced by the fermentation of a selected strain of Aspergillus oryzae.    Activi
+       'SKB' (activity unit): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.5837 | source=BVZyme TDS AF220.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: TECH NICAL DATA SHEET                    BVZyme A F220 ® Bakery Enzyme  Product Description Enzyme preparation based on amylase     Fungal α-Effective material amylase produced by the fermentation of a selected strain of Aspergillus oryzae.    Activi
+       'FAU' (activity unit): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+================================================================================
+[U-8] What is the microbial source of BVZyme xylanase?
+  Expected data: microbial source of xylanase
+================================================================================
+
+  R1: score=0.7230 | source=TDS BVzyme HCF MAX64.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: sture: <15%              TECH NICAL DATA SHEET    Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern BVZyme HCF MAX64 ® Bakery Enzyme biotechnology. BVZyme HCF  MAX64 ®used in bakery and br
+       'aspergillus' (source): IN FRAGMENT — PDF: NOT FOUND IN PDF
+
+  R2: score=0.6962 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: cochemical %             TECH NICAL DATA SHEET    Fungal xylanase produced by fermenting a selected unique strain of Aspergillus , with the application of modern BVZyme HCF MAX63 ® Bakery Enzyme biotechnology. 2205Activity XylH/g BVZyme HCF  MAX63 ®A
+       'aspergillus' (source): IN FRAGMENT — PDF: NOT FOUND IN PDF
+
+  R3: score=0.6398 | source=TDS BVZyme HCB708.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: TECH NICAL DATA SHEET                    BVZyme HC B708 ® Bakery Enzyme  Product Description Enzyme preparation based on xylanase.     Bacterial  xylanase produced by fermenting a selected  strain of Bacillus subtilis , with the application of modern
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[U-9] How to combine alpha-amylase and xylanase for bread?
+  Expected data: combining alpha-amylase and xylanase
+================================================================================
+
+  R1: score=0.6472 | source=TDS BVzyme HCF MAX63.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Enzyme preparation based on endo -Product Description xylanase.               Effective material      Optimize Gluten extensibility and gas retention , improve oven spring and loaf volume , increase  volume, increase  tolerance, improve baking perfor
+       'xylanase' (enzyme): IN FRAGMENT — PDF: VERIFIED
+
+  R2: score=0.6402 | source=TDS BVzyme HCF MAX64.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: Enzyme preparation based on endo -Product Description xylanase.               Effective material      Optimize Gluten extensibility and gas retention , improve oven spring and loaf volume, increase  volume, increase  tolerance , improve baking perfor
+       'xylanase' (enzyme): IN FRAGMENT — PDF: VERIFIED
+
+  R3: score=0.5905 | source=TDS BVzyme HCF400.pdf
+       RELEVANT + DATA PRESENT
+       TEXT: TECH NICAL DATA SHEET                   BVZyme HCF400 ® Bakery Enzyme  Product Description Enzyme preparation based on xylanase.     Fungal xylanase produced by fermenting a selected strain of Aspergillus niger, with the application of modern Effecti
+       'xylanase' (enzyme): IN FRAGMENT — PDF: VERIFIED
+
+  >>> VERDICT: GOOD — R1 is from relevant product AND contains useful data
+
+================================================================================
+[U-10] What packaging is used for BVZyme products?
+  Expected data: packaging information
+================================================================================
+
+  R1: score=0.6232 | source=TDS L65pdf.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Product Description                          5-5Dosage 0 ppm Aspect: free flowing powder Color: white-  white Organoleptic cream Physicochemical Moisture: <15%Enzyme preparation based on TECH NICAL DATA SHEET  VTR&beyond  No.8, Pingbei Rd1, Science a
+
+  R2: score=0.5457 | source=BVZyme TDS A SOFT305(1).pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: TECH NICAL DATA SHEET    BVZyme A SOFT 305® Bakery Enzyme Product Description Enzyme preparation based on Maltogenic Amylase      Effective material  BVZyme A SOFT 305® is an amylolytic enzyme system prepared from selected strains of Bacillus sp. Act
+
+  R3: score=0.5429 | source=BVZyme GO MAX 63 TDS.pdf
+       RELEVANT PRODUCT but data not in chunk
+       TEXT: Aspect: free flowing powder Color: white-  white cream Physicochemical Moisture: <15%VTR&beyond  No.8, Pingbei Rd1, Science and Technology Industry  Zone, Nanping, Zhuhai , Guangdong, China.  Stresemann str.25,10963 Berlin, Germany  Tel:  86-756-8676
+
+  >>> VERDICT: PARTIAL — Relevant product found but not in R1 or data incomplete
+
+
+====================================================================================================
+WINNING SOLUTION — 16-QUERY CROSS-CHECK SUMMARY
+====================================================================================================
+  COMP  : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+  FR-1  : [MISS] R1_useful=False | No relevant product or data in top-3
+  FR-2  : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+  FR-3  : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  FR-4  : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+  EN-1  : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  U-1   : [MISS] R1_useful=False | No relevant product or data in top-3
+  U-2   : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  U-3   : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  U-4   : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+  U-5   : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  U-6   : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+  U-7   : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+  U-8   : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  U-9   : [GOOD] R1_useful=True  | R1 is from relevant product AND contains useful data
+  U-10  : [PART] R1_useful=False | Relevant product found but not in R1 or data incomplete
+
+  Good (R1 relevant + data):  7/16
+  Partial:                     7/16
+  Miss:                        2/16
+  R1 useful:                   7/16
